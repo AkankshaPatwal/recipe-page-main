@@ -1,0 +1,145 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Outfit", sans-serif;
+    font-size: 1.125rem;
+    background-color: hsl(30, 54%, 90%);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    gap: 24px;
+}
+
+h1,h2{
+    font-family: "Young-serif", serif;
+    font-weight: 600;
+}
+h1{
+    font-size: 2.25rem;
+    color: hsl(24, 5%, 18%);
+    margin-bottom: 12px;
+}
+h2{
+    color: hsl(14, 45%, 36%);
+    margin-bottom: 4px;
+}
+.recipe-page-container{
+    margin-top: 50px;
+    padding: 40px;
+    width: 100%;
+    max-width: 750px;
+    display: flex;
+    flex-direction: column;
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 24px;
+}
+
+
+.recipe-image {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 12px;
+}
+
+.recipe-description{
+    font-size: 1.0625rem;
+    line-height: 1.5;
+    
+}
+.preparation-time{
+    background-color: hsl(330, 100%, 98%);
+    padding: 16px 24px;
+    border-radius: 12px;
+    margin-top: 12px;
+}
+.preparation-time-heading{
+    color: hsl(332, 51%, 32%);
+}
+
+.preparation-time-list-items{
+    margin-bottom: 10px;
+    
+    font-weight: 400;
+    margin-top: 0;
+}
+
+.ingredients-list {
+    padding-left: 24px;
+    line-height: 1.5;
+}
+
+.ingredients-list-items {
+    padding-left: 12px;
+    margin-bottom: 8px;
+}
+
+.instructions-list {
+    padding-left: 24px;
+    line-height: 1.5;
+}
+
+.instructions-list-items {
+    padding-left: 12px;
+    margin-bottom: 12px;
+}
+
+.nutrition-table{
+    display: flex;
+    flex-direction: column;
+    width:100%;
+}
+
+.nutrition{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    
+    font-weight: 600;
+    padding: 12px 24px;
+    border-bottom: 1px solid hsl(30, 18%, 87%); 
+    color:hsl(14, 45%, 36%)
+}
+.nutrition p {
+    margin: 0;
+}
+
+.nutrition p:last-child {
+    text-align: center;
+}
+
+.nutrition:last-child {
+    border-bottom: none;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid hsl(30, 18%, 87%);
+    width: 100%;
+    margin: 24px 0;
+}
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 0;
+        background-color: hsl(0, 0%, 100%);
+    }
+
+    .recipe-page-container {
+        width: 100%;
+        max-width: 100%;
+        padding: 32px 24px;
+        border-radius: 0;
+    }
+
+    h1 {
+        font-size: 1.875rem;
+    }
+
+}
